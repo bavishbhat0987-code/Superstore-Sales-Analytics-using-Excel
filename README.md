@@ -66,3 +66,13 @@ The dataset is sourced from Kaggle and contains retail sales data including:
 - High value orders are concentrated in specific segments and regions
 
 ---
+
+##  Author
+**Bavish Bhat**  
+GitHub: https://github.com/bavishbhat0987-code  
+
+---
+
+## Learning Outcome
+This project demonstrates practical Excel skills including data cleaning, logical analysis, lookup functions, and pivot-based reporting, suitable for entry-level analytics and business roles.
+
